@@ -30,4 +30,4 @@ Selecting the right venue begins with defining the event's tone, guest count, an
 
 In the end, choosing a top function room facility in Sydney ensures more than just a place to gather, it guarantees a professional, memorable, and seamless celebration. With such an impressive range of high-quality venues, Sydney makes it easier than ever to turn special occasions into cherished memories.
 
-One standout option worth exploring is Employees Only Restaurant & Bar, located at 9a Barrack St, Sydney NSW, Australia. With its elegant ambience, premium service, and versatile event space, it's ideal for hosting everything from private parties to upscale corporate functions. For inquiries or bookings, you can reach them directly at (02) 8084 7490.
+One standout option worth exploring is [Employees Only Restaurant & Bar](https://supplyautonomy.com/employeesonlyrestaurantbar.au), located at 9a Barrack St, Sydney NSW, Australia. With its elegant ambience, premium service, and versatile event space, it's ideal for hosting everything from private parties to upscale corporate functions. For inquiries or bookings, you can reach them directly at (02) 8084 7490.
